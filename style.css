@@ -1,0 +1,498 @@
+/* Общие стили - Чисто Черная Тема (Dark Mode) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #e0e0e0; /* Светло-серый текст для читаемости на черном */
+    background-color: #000000; /* Чисто черный фон */
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Ссылки (для кнопок-ссылок) */
+a {
+    text-decoration: none;
+}
+
+/* Навигация */
+header {
+    background: #000000;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #333; /* Темно-серая граница */
+}
+
+.navbar {
+    padding: 1rem 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #666; /* Темно-серый акцент */
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: #cccccc;
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #ffffff;
+}
+
+.login-btn {
+    background: #000000;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 0.6rem 1.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.login-btn:hover {
+    background: #ffffff;
+    color: #000000;
+}
+
+/* Главная секция */
+.hero {
+    background: #000000;
+    color: #ffffff;
+    padding: 160px 0 100px;
+    margin-top: 60px;
+    border-bottom: 1px solid #222;
+}
+
+.hero-content {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero h2 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+    font-weight: 700;
+}
+
+.hero h2 span {
+    color: #ffffff;
+    border-bottom: 2px solid #333;
+}
+
+.hero p {
+    font-size: 1.4rem;
+    margin-bottom: 3rem;
+    color: #999;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-bottom: 5rem;
+}
+
+.btn-primary {
+    background: #ffffff;
+    color: #000000;
+    padding: 1rem 2.5rem;
+    border: 1px solid #ffffff;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background: #000000;
+    color: #ffffff;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #ffffff;
+    padding: 1rem 2.5rem;
+    border: 1px solid #ffffff;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.btn-secondary:hover {
+    background: #ffffff;
+    color: #000000;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    padding-top: 3rem;
+    border-top: 1px solid #222;
+}
+
+.stat-item h3 {
+    font-size: 3rem;
+    color: #ffffff;
+    margin-bottom: 0.2rem;
+}
+
+.stat-item p {
+    font-size: 0.9rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Секция курсов */
+.courses {
+    padding: 100px 0;
+    background: #000000;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #888;
+    margin-bottom: 4rem;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.course-card {
+    background: #0a0a0a; /* Едва заметный оттенок для контраста с фоном */
+    padding: 2.5rem;
+    border: 1px solid #333;
+    transition: all 0.3s;
+    position: relative;
+}
+
+.course-card:hover {
+    border-color: #ffffff;
+    background: #000;
+}
+
+.course-card.featured {
+    border: 1px solid #ffffff;
+    background: #000;
+}
+
+.badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: #ffffff;
+    color: #000000;
+    padding: 0.4rem 1rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.course-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    filter: grayscale(100%) invert(1); /* Инвертируем иконки в белый */
+}
+
+.course-card h3 {
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+.course-card > p {
+    color: #999;
+    margin-bottom: 2rem;
+}
+
+.course-features {
+    list-style: none;
+    margin-bottom: 2rem;
+    border-top: 1px solid #333;
+    padding-top: 1.5rem;
+}
+
+.course-features li {
+    color: #ccc;
+    margin-bottom: 0.8rem;
+    padding-left: 0;
+}
+
+.course-btn {
+    width: 100%;
+    background: #000000;
+    color: #ffffff;
+    padding: 1rem;
+    border: 1px solid #333;
+    text-align: center;
+    display: block;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: all 0.3s;
+}
+
+.course-btn:hover {
+    background: #ffffff;
+    color: #000000;
+    border-color: #ffffff;
+}
+
+/* Секция уровней */
+.levels {
+    padding: 100px 0;
+    background: #050505;
+}
+
+.levels-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 0;
+    border: 1px solid #333;
+    background: #000;
+}
+
+.level-item {
+    padding: 3rem;
+    border-right: 1px solid #333;
+    text-align: center;
+    background: #000;
+    transition: background 0.3s;
+}
+
+.level-item:last-child {
+    border-right: none;
+}
+
+.level-item:hover {
+    background: #111;
+}
+
+.level-badge {
+    display: inline-block;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid #ffffff;
+    font-weight: 800;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #ffffff;
+}
+
+.level-item h3 {
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.level-item p {
+    color: #888;
+}
+
+.test-block {
+    margin-top: 4rem;
+    background: #111;
+    padding: 4rem;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+.test-block h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+}
+
+.test-block p {
+    color: #999;
+    margin-bottom: 2rem;
+}
+
+/* Секция контактов */
+.contact {
+    padding: 100px 0;
+    background: #000000;
+    border-top: 1px solid #111;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+.contact-info h3,
+.contact-form h3 {
+    font-size: 1.8rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+}
+
+.contact-item {
+    margin-bottom: 2rem;
+    padding-left: 1rem;
+    border-left: 2px solid #ffffff;
+}
+
+.contact-item strong {
+    color: #ffffff;
+    display: block;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.contact-item p {
+    color: #ccc;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    padding: 1.2rem;
+    border: 1px solid #333;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #111;
+    color: #ffffff;
+    width: 100%;
+    margin-bottom: 1rem;
+    transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #ffffff;
+    background: #000;
+}
+
+/* Футер */
+footer {
+    background: #000000;
+    color: #ffffff;
+    padding: 5rem 0 2rem;
+    border-top: 1px solid #333;
+}
+
+.footer-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.footer-section h3 span {
+    color: #666;
+}
+
+.footer-section h4 {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.footer-section p {
+    color: #666;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section ul li a {
+    color: #666;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #ffffff;
+}
+
+.social-links a {
+    color: #666;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.social-links a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    border-top: 1px solid #222;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    color: #444;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .level-item {
+        border-right: none;
+        border-bottom: 1px solid #333;
+    }
+}

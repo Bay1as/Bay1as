@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест на уровень английского - English Master</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .test-section {
+            padding: 150px 0 100px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .question-card {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        .question-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        .options label {
+            display: block;
+            padding: 10px;
+            border: 1px solid #eee;
+            margin-bottom: 5px;
+            cursor: pointer;
+        }
+        .options label:hover {
+            background: #f0f0f0;
+        }
+        .options input {
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>English<span>Master</span></h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="test-section">
+            <h2 style="text-align: center; margin-bottom: 2rem;">Определение уровня</h2>
+
+            <form>
+                <div class="question-card">
+                    <div class="question-title">1. I _____ from Kazakhstan.</div>
+                    <div class="options">
+                        <label><input type="radio" name="q1"> is</label>
+                        <label><input type="radio" name="q1"> are</label>
+                        <label><input type="radio" name="q1"> am</label>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <div class="question-title">2. She _____ to school every day.</div>
+                    <div class="options">
+                        <label><input type="radio" name="q2"> go</label>
+                        <label><input type="radio" name="q2"> goes</label>
+                        <label><input type="radio" name="q2"> going</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary" style="width: 100%;">Узнать результат</button>
+            </form>
+        </section>
+    </div>
+</body>
+</html>
